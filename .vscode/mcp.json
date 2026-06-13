@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"figma": {
+			"url": "https://www.figma.com/design/udFRXUelOXuZV29IRpWNQ7/KBT--Copy-?node-id=0-1&p=f&m=dev",
+			"type": "http"
+		},
+		"my-mcp-server-e2a51a71": {
+			"url": "https://www.figma.com/design/udFRXUelOXuZV29IRpWNQ7/KBT--Copy-?node-id=0-1&p=f&m=dev",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
